@@ -191,7 +191,7 @@
                     },
                     "utils_nfcore_pipeline": {
                         "branch": "master",
-                        "git_sha": "c87ca93172a37577c25034898e187b82265d72c8",
+                        "git_sha": "59322e9676aba172018cfbd2d4d7c11d78fa435d",
                         "installed_by": ["subworkflows"]
                     },
                     "utils_nfschema_plugin": {
