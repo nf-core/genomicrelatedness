@@ -6,72 +6,73 @@
                     "bcftools": "1.23.1"
                 },
                 "BCFTOOLS_CONCAT": {
-                    "bcftools": "1.23.1"
+                    "bcftools": 1.25
                 },
                 "BCFTOOLS_ISEC": {
-                    "bcftools": "1.23.1"
+                    "bcftools": 1.25
                 },
                 "BCFTOOLS_MPILEUP": {
                     "bcftools": "1.23.1"
                 },
                 "BCFTOOLS_SORT": {
-                    "bcftools": "1.23.1"
+                    "bcftools": 1.25
                 },
                 "BCFTOOLS_STATS": {
-                    "bcftools": "1.23.1"
+                    "bcftools": 1.25
                 },
                 "BUILD_INTERVALS": {
                     "gawk": "5.3.1"
                 },
                 "BWAMEM2_INDEX": {
-                    "bwamem2": "2.2.1"
+                    "bwamem2": 2.3
                 },
                 "BWAMEM2_MEM": {
-                    "bwamem2": "2.2.1",
+                    "bwamem2": 2.3,
                     "samtools": "1.22.1"
                 },
                 "FASTP": {
-                    "fastp": "1.1.0"
+                    "fastp": "1.4.0"
                 },
                 "GATK4_ADDORREPLACEREADGROUPS": {
-                    "gatk4": "4.6.2.0"
+                    "gatk4": "4.7.0.0"
                 },
                 "GATK4_ANALYZECOVARIATES": {
-                    "gatk4": "4.6.2.0"
+                    "gatk4": "4.7.0.0"
                 },
                 "GATK4_APPLYBQSR": {
-                    "gatk4": "4.6.2.0"
+                    "gatk4": "4.7.0.0",
+                    "samtools": 1.24
                 },
                 "GATK4_BASERECALIBRATOR": {
-                    "gatk4": "4.6.2.0"
+                    "gatk4": "4.7.0.0"
                 },
                 "GATK4_CREATESEQUENCEDICTIONARY": {
-                    "gatk4": "4.6.2.0"
+                    "gatk4": "4.7.0.0"
                 },
                 "GATK4_GATHERBQSRREPORTS": {
-                    "gatk4": "4.6.2.0"
+                    "gatk4": "4.7.0.0"
                 },
                 "GATK4_GENOMICSDBIMPORT": {
-                    "gatk4": "4.6.2.0"
+                    "gatk4": "4.7.0.0"
                 },
                 "GATK4_GENOTYPEGVCFS": {
-                    "gatk4": "4.6.2.0"
+                    "gatk4": "4.7.0.0"
                 },
                 "GATK4_HAPLOTYPECALLER": {
-                    "gatk4": "4.6.2.0"
+                    "gatk4": "4.7.0.0"
                 },
                 "GATK4_MARKDUPLICATES": {
-                    "gatk4": "4.6.2.0",
-                    "samtools": 1.21
+                    "gatk4": "4.7.0.0",
+                    "samtools": 1.24
                 },
                 "GATK4_MERGEVCFS": {
-                    "gatk4": "4.6.2.0"
+                    "gatk4": "4.7.0.0"
                 },
                 "GATK4_SELECTVARIANTS": {
-                    "gatk4": "4.6.2.0"
+                    "gatk4": "4.7.0.0"
                 },
                 "GATK4_VARIANTFILTRATION": {
-                    "gatk4": "4.6.2.0"
+                    "gatk4": "4.7.0.0"
                 },
                 "GUNZIP": {
                     "gunzip": 1.13
@@ -83,20 +84,26 @@
                 "PRESEQ_CCURVE": {
                     "preseq": "3.2.0"
                 },
+                "PRESEQ_LCEXTRAP": {
+                    "preseq": "3.2.0"
+                },
                 "SAMTOOLS_CONVERT": {
-                    "samtools": 1.24
+                    "samtools": 1.25
                 },
                 "SAMTOOLS_FAIDX": {
-                    "samtools": "1.23.1"
+                    "samtools": 1.25
                 },
                 "SAMTOOLS_INDEX": {
-                    "samtools": "1.23.1"
+                    "samtools": 1.25
                 },
                 "SAMTOOLS_MERGE": {
-                    "samtools": "1.23.1"
+                    "samtools": 1.25
                 },
                 "SAMTOOLS_STATS": {
-                    "samtools": "1.23.1"
+                    "samtools": 1.25
+                },
+                "VCFTOOLS_THIN": {
+                    "vcftools": "0.1.17"
                 },
                 "Workflow": {
                     "nf-core/genomicrelatedness": "v1.0.0dev"
@@ -380,6 +387,7 @@
                 "preprocessing/fastp/WT_REP2_C_RGID1_R1.fastp.fastq.gz",
                 "preprocessing/fastp/WT_REP2_C_RGID1_R2.fastp.fastq.gz",
                 "preprocessing/preseq",
+                "preprocessing/preseq/WT_REP1.lc_extrap.txt",
                 "preprocessing/stats",
                 "preprocessing/stats/WT_REP1.stats",
                 "preprocessing/stats/WT_REP2.stats",
@@ -442,10 +450,10 @@
                 "variant_calling/gatk/stats/called_variants.gatk.bcftools_stats.txt"
             ]
         ],
-        "timestamp": "2026-07-22T10:46:39.820891688",
+        "timestamp": "2026-12-14T09:55:31.376826677",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.6"
+            "nextflow": "26.10.8"
         }
     }
 }
