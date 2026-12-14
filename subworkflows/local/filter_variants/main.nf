@@ -36,7 +36,7 @@ workflow FILTER_VARIANTS {
             def new_meta = meta + [ id: "${meta.id}.selected" ]
             tuple(new_meta, vcf_filtered, tbi_filtered, [])
         }
-    GATK4_SELECTVARIANTS(ch_selected_input)
+    GATK4_SELECTVARIANTS(ch_selected_input, [[], [], [], []])
 
     emit:
     vcf = GATK4_SELECTVARIANTS.out.vcf

@@ -37,12 +37,12 @@
                     },
                     "bwamem2/index": {
                         "branch": "master",
-                        "git_sha": "baaeefb43222b8e9b253330d70d95dce2885b40a",
+                        "git_sha": "7d3341b9b2090744bde2c498ba49768f5e3c50cd",
                         "installed_by": ["modules"]
                     },
                     "bwamem2/mem": {
                         "branch": "master",
-                        "git_sha": "baaeefb43222b8e9b253330d70d95dce2885b40a",
+                        "git_sha": "7d3341b9b2090744bde2c498ba49768f5e3c50cd",
                         "installed_by": ["modules"]
                     },
                     "fastp": {
@@ -82,12 +82,12 @@
                     },
                     "gatk4/genomicsdbimport": {
                         "branch": "master",
-                        "git_sha": "ab771f1da1b7c3b4fde356f82ed20d01c95fd1c5",
+                        "git_sha": "d1a5a967403f20f740c6bea3ce8e5079c8b74400",
                         "installed_by": ["modules"]
                     },
                     "gatk4/genotypegvcfs": {
                         "branch": "master",
-                        "git_sha": "ab771f1da1b7c3b4fde356f82ed20d01c95fd1c5",
+                        "git_sha": "d1a5a967403f20f740c6bea3ce8e5079c8b74400",
                         "installed_by": ["modules"]
                     },
                     "gatk4/haplotypecaller": {
@@ -107,7 +107,7 @@
                     },
                     "gatk4/selectvariants": {
                         "branch": "master",
-                        "git_sha": "3ecf9eb9ab27caca69736d3d411a60d53c3383e1",
+                        "git_sha": "808f5d476b2dfbf971ad0d44f98faf52cc7287d3",
                         "installed_by": ["modules"]
                     },
                     "gatk4/variantfiltration": {
@@ -132,7 +132,7 @@
                     },
                     "multiqc": {
                         "branch": "master",
-                        "git_sha": "868791e991feaaeff234b79f7910b6b442627529",
+                        "git_sha": "772fed86c946e28a6cbf34c5c97967f01250a6d1",
                         "installed_by": ["modules"]
                     },
                     "preseq/ccurve": {
